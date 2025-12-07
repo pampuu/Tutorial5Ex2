@@ -1,0 +1,102 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\076bc\\source\\repos\\Tutorial5Ex2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{08DB767D-480A-429B-8E0C-93DCC89DF883}|Tutorial5Ex2\\Tutorial5Ex2.csproj|c:\\users\\076bc\\source\\repos\\tutorial5ex2\\tutorial5ex2\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08DB767D-480A-429B-8E0C-93DCC89DF883}|Tutorial5Ex2\\Tutorial5Ex2.csproj|solutionrelative:tutorial5ex2\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08DB767D-480A-429B-8E0C-93DCC89DF883}|Tutorial5Ex2\\Tutorial5Ex2.csproj|C:\\Users\\076bc\\source\\repos\\Tutorial5Ex2\\tutorial5ex2\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{08DB767D-480A-429B-8E0C-93DCC89DF883}|Tutorial5Ex2\\Tutorial5Ex2.csproj|solutionrelative:tutorial5ex2\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08DB767D-480A-429B-8E0C-93DCC89DF883}|Tutorial5Ex2\\Tutorial5Ex2.csproj|C:\\Users\\076bc\\source\\repos\\Tutorial5Ex2\\tutorial5ex2\\views\\student\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{08DB767D-480A-429B-8E0C-93DCC89DF883}|Tutorial5Ex2\\Tutorial5Ex2.csproj|solutionrelative:tutorial5ex2\\views\\student\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08DB767D-480A-429B-8E0C-93DCC89DF883}|Tutorial5Ex2\\Tutorial5Ex2.csproj|C:\\Users\\076bc\\source\\repos\\Tutorial5Ex2\\tutorial5ex2\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{08DB767D-480A-429B-8E0C-93DCC89DF883}|Tutorial5Ex2\\Tutorial5Ex2.csproj|solutionrelative:tutorial5ex2\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08DB767D-480A-429B-8E0C-93DCC89DF883}|Tutorial5Ex2\\Tutorial5Ex2.csproj|C:\\Users\\076bc\\source\\repos\\Tutorial5Ex2\\tutorial5ex2\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{08DB767D-480A-429B-8E0C-93DCC89DF883}|Tutorial5Ex2\\Tutorial5Ex2.csproj|solutionrelative:tutorial5ex2\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\076bc\\source\\repos\\Tutorial5Ex2\\Tutorial5Ex2\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Tutorial5Ex2\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\076bc\\source\\repos\\Tutorial5Ex2\\Tutorial5Ex2\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Tutorial5Ex2\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T18:02:55.792Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\076bc\\source\\repos\\Tutorial5Ex2\\Tutorial5Ex2\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "Tutorial5Ex2\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\076bc\\source\\repos\\Tutorial5Ex2\\Tutorial5Ex2\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "Tutorial5Ex2\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T17:57:39.053Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\076bc\\source\\repos\\Tutorial5Ex2\\Tutorial5Ex2\\Views\\Student\\Details.cshtml",
+              "RelativeDocumentMoniker": "Tutorial5Ex2\\Views\\Student\\Details.cshtml",
+              "ToolTip": "C:\\Users\\076bc\\source\\repos\\Tutorial5Ex2\\Tutorial5Ex2\\Views\\Student\\Details.cshtml",
+              "RelativeToolTip": "Tutorial5Ex2\\Views\\Student\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T17:58:56.142Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\076bc\\source\\repos\\Tutorial5Ex2\\Tutorial5Ex2\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Tutorial5Ex2\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\076bc\\source\\repos\\Tutorial5Ex2\\Tutorial5Ex2\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Tutorial5Ex2\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T17:59:02.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\076bc\\source\\repos\\Tutorial5Ex2\\Tutorial5Ex2\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Tutorial5Ex2\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\076bc\\source\\repos\\Tutorial5Ex2\\Tutorial5Ex2\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Tutorial5Ex2\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T17:46:10.874Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
